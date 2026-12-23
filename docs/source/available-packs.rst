@@ -39,7 +39,7 @@ The ``docs`` pack contains the dependencies required to build the documentation 
 - ``sphinx_rtd_theme``
 - ``sphinx-copybutton``
 - ``doctr``
-- ``m2r``
+- ``m2r2``
 
 ========
 plotting
