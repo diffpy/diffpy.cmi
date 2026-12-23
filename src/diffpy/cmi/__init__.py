@@ -12,16 +12,13 @@
 # See LICENSE.rst for license information.
 #
 ##############################################################################
-"""Complex modeling infrastructure:
-a modular framework for multi-modal modeling of scientific data."""
-
-__all__ = [
-    "__version__",
-]
+"""Complex modeling infrastructure: a modular framework for multi-modal
+modeling of scientific data."""
 
 # package version
 from diffpy.cmi.version import __version__  # noqa
 
+# silence the pyflakes syntax checker
 assert __version__ or True
 
 # End of file
