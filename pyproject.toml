@@ -1,5 +1,5 @@
 [build-system]
-requires = ["setuptools>=62.0", "setuptools-git-versioning>=2.0"]
+requires = ["setuptools>=77.0", "setuptools-git-versioning>=2.0"]
 build-backend = "setuptools.build_meta"
 
 [project]
@@ -15,12 +15,13 @@ description = "Complex modeling infrastructure: a modular framework for multi-mo
 keywords = ['modelling', 'regression', 'diffraction', 'PDF', 'complex-modeling']
 readme = "README.rst"
 requires-python = ">=3.11, <3.14"
+license = "BSD-3-Clause"
+license-files = ["LICENSE.rst"]
 classifiers = [
         'Development Status :: 5 - Production/Stable',
         'Environment :: Console',
         'Intended Audience :: Developers',
         'Intended Audience :: Science/Research',
-        'License :: OSI Approved :: BSD License',
         'Operating System :: MacOS :: MacOS X',
         'Operating System :: Microsoft :: Windows',
         'Operating System :: POSIX',
