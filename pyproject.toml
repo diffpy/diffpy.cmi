@@ -56,8 +56,8 @@ cmi = "diffpy.cmi.cli:main"
 dependencies = {file = ["requirements/packs/core.txt"]}
 
 [tool.codespell]
-exclude-file = ".codespell/ignore_lines.txt"
-ignore-words = ".codespell/ignore_words.txt"
+exclude-file = ".codespell/ignore-lines.txt"
+ignore-words = ".codespell/ignore-words.txt"
 skip = "*.cif,*.dat"
 
 [tool.docformatter]
