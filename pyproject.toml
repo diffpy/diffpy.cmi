@@ -6,13 +6,15 @@ build-backend = "setuptools.build_meta"
 name = "diffpy.cmi"
 dynamic=['version', 'dependencies']
 authors = [
-  { name="Simon Billinge", email="sbillinge@ucsb.edu" },
+  {name="Simon Billinge", email="sbillinge@ucsb.edu"},
+  {name="Caden Myers", email="cjm2304@columbia.edu"},
 ]
 maintainers = [
-  { name="Simon Billinge", email="sbillinge@ucsb.edu" },
+  {name="Simon Billinge", email="sbillinge@ucsb.edu"},
+  {name="Caden Myers", email="cjm2304@columbia.edu"},
 ]
 description = "Complex modeling infrastructure: a modular framework for multi-modal modeling of scientific data."
-keywords = ['modelling', 'regression', 'diffraction', 'PDF', 'complex-modeling']
+keywords = ['modeling', 'regression', 'diffraction', 'PDF', 'complex-modeling']
 readme = "README.rst"
 requires-python = ">=3.11, <3.14"
 classifiers = [
