@@ -25,6 +25,7 @@
         :target: https://anaconda.org/conda-forge/diffpy.cmi
 
 .. |PR| image:: https://img.shields.io/badge/PR-Welcome-29ab47ff
+        :target: https://github.com/diffpy/diffpy.cmi/pulls
 
 .. |PyPI| image:: https://img.shields.io/pypi/v/diffpy.cmi
         :target: https://pypi.org/project/diffpy.cmi/
@@ -190,12 +191,12 @@ trying to commit again.
 
 Improvements and fixes are always appreciated.
 
-Before contributing, please read our `Code of Conduct <https://github.com/diffpy/diffpy.cmi/blob/main/CODE_OF_CONDUCT.rst>`_.
+Before contributing, please read our `Code of Conduct <https://github.com/diffpy/diffpy.cmi/blob/main/CODE-OF-CONDUCT.rst>`_.
 
 Contact
 -------
 
-For more information on diffpy.cmi please visit the project `web-page <https://diffpy.github.io/>`_ or email Simon Billinge at sbillinge@ucsb.edu.
+For more information on diffpy.cmi please visit the project `web-page <https://diffpy.github.io/>`_ or email the maintainers Simon Billinge (sbillinge@ucsb.edu) and Caden Myers (cjm2304@columbia.edu).
 
 Acknowledgements
 ----------------
